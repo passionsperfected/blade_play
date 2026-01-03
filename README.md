@@ -1,4 +1,27 @@
-# Knife Catalog
+# Knife Notes
+
+# System
+
+**Wicked Edge Generation 4 Pro**
+
+Stones:
+- 50/80 black/grey 
+- 100/200 red/orange
+- 400/600 yellow/green
+- 800/1000 blue/purple
+- 1500/2000 green/grey
+- 3000/glass blue/white
+
+Lapping Films:
+- 9 micron
+- 6 micron
+- 3 micron
+- 1.5 micron
+- 1 micron
+- 0.1 micron
+
+
+# Blades
 
 ---
 
@@ -8,15 +31,24 @@
 <td><img src="trimmed_images/IMG_2527.JPG" width="512"></td>
 <td>
 <strong>Brand: Amazon</strong><br>
-<strong>Name:</strong><br>
-<strong>Steel:</strong><br>
-<strong>Angle:</strong> 16<br>
-<strong>Last Sharpened:</strong>
+<strong>Name: Unknown</strong><br>
+<strong>Steel: Unknown Stainless</strong><br>
+<strong>Angle: 16</strong><br>
+<strong>Last Sharpened: Jan 3rd 2025</strong>
 </td>
 </tr>
 </table>
 
 **Notes:**
+
+Primary use case: kitchen beater.
+
+- Strong Progression:
+  - 50,80,100,200,400,600,800,1000,1500,2000,3000
+- Lapping Film Progression:
+  - 9 micron
+
+Heal to tip, tip to heal strokes. Each stone was used until burr present, then strokes of 15, 10, and 5.
 
 ---
 
@@ -208,13 +240,22 @@
 <strong>Brand:</strong><br>
 <strong>Name:</strong><br>
 <strong>Steel: Damascus Clad VG10</strong><br>
-<strong>Angle:</strong><br>
-<strong>Last Sharpened:</strong>
+<strong>Angle: 18</strong><br>
+<strong>Last Sharpened: Jan 3rd 2025</strong>
 </td>
 </tr>
 </table>
 
 **Notes:**
+
+Primary use case: fine kitchen work
+
+- Strong Progression:
+  - 50,80,100,200,400,600,800,1000,1500,2000,3000
+- Lapping Film Progression:
+  - 9,6,3,1.5,1,0.1
+
+Heal to tip, tip to heal strokes. Each stone was used until burr present, then strokes of 15, 10, and 5.
 
 ---
 
@@ -262,8 +303,8 @@
 <strong>Brand:</strong><br>
 <strong>Name:</strong><br>
 <strong>Steel:</strong><br>
-<strong>Angle:</strong><br>
-<strong>Last Sharpened:</strong>
+<strong>Angle: 18</strong><br>
+<strong>Last Sharpened: Jan 2nd 2025</strong>
 </td>
 </tr>
 </table>
@@ -280,8 +321,8 @@
 <strong>Brand:</strong><br>
 <strong>Name:</strong><br>
 <strong>Steel:</strong><br>
-<strong>Angle:</strong><br>
-<strong>Last Sharpened:</strong>
+<strong>Angle: 20</strong><br>
+<strong>Last Sharpened: Jan 2nd 2025</strong>
 </td>
 </tr>
 </table>
@@ -298,8 +339,8 @@
 <strong>Brand:</strong><br>
 <strong>Name:</strong><br>
 <strong>Steel:</strong><br>
-<strong>Angle:</strong><br>
-<strong>Last Sharpened:</strong>
+<strong>Angle: 20</strong><br>
+<strong>Last Sharpened: Jan 2nd 2025</strong>
 </td>
 </tr>
 </table>
